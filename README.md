@@ -10,10 +10,10 @@ I'm a Master of Science in Bioinformatics and Systems Biology from the Technical
 
 ## Projects
 
-- **ABaCo**: addressing technical heterogeneity with Adversarial Generative Models for metagenomics
-- **GEA**: decomposing GNN embeddings for Graph Explainable Attribution using Sparse Autoencoders
-- **metaWGCNA**: co-expression analysis for understanding OMPs degradation in complex microbiomes
-- **scRUEDA**: scRNA-seq Reconstruction of Unseen Embeddings via Directed Alignment using Conditional Flow Matching
+- **[ABaCo](https://github.com/Multiomics-Analytics-Group/abaco)**: addressing technical heterogeneity with Adversarial Generative Models for metagenomics
+- **[GEA](https://github.com/Multiomics-Analytics-Group/gea)**: decomposing GNN embeddings for Graph Explainable Attribution using Sparse Autoencoders
+- **[metaWGCNA](https://github.com/edircoli/metaWGCNA)**: co-expression analysis for understanding OMPs degradation in complex microbiomes
+- **[scRUEDA](https://github.com/edircoli/scRUEDA)**: scRNA-seq Reconstruction of Unseen Embeddings via Directed Alignment using Conditional Flow Matching
 
 ---
 
