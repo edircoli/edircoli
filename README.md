@@ -10,10 +10,14 @@ I'm a Master of Science in Bioinformatics and Systems Biology from the Technical
 
 ## Projects
 
+### Research
 - **[ABaCo](https://github.com/Multiomics-Analytics-Group/abaco)**: addressing technical heterogeneity with Adversarial Generative Models for metagenomics
 - **[GEA](https://github.com/Multiomics-Analytics-Group/gea)**: decomposing GNN embeddings for Graph Explainable Attribution using Sparse Autoencoders
 - **[metaWGCNA](https://github.com/edircoli/metaWGCNA)**: co-expression analysis for understanding OMPs degradation in complex microbiomes
 - **[scRUEDA](https://github.com/edircoli/scRUEDA)**: scRNA-seq Reconstruction of Unseen Embeddings via Directed Alignment using Conditional Flow Matching
+
+### Pipeline
+- **[nf-seabed-symphony](https://github.com/biosustain/dsp_nf_seabed_symphony)**: Nextflow implementation of a metagenomics pipeline for Biosynthetic Gene Clusters (BGCs) identification
 
 ---
 
