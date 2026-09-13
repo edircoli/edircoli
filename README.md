@@ -1,6 +1,6 @@
 # Sup 👋
 
-I'm a Master of Science in Bioinformatics and Systems Biology from the Technical University of Denmark (DTU), currently developing novel machine learning frameworks at the Multi-omics Network Analytics group at NNF BRIGHT. My work focuses on leveraging generative models for bioinformatics applications, specially on:
+I'm a Master of Science in Bioinformatics and Systems Biology from the Technical University of Denmark (DTU), currently developing novel machine learning frameworks at the Multi-omics Network Analytics group at DTU Health Tech. My work focuses on leveraging generative models for bioinformatics applications, specially on:
 
 - Mechanistic interpretability from bioinformatics black-boxes.
 - Modelling of biological systems in decomposed space.
